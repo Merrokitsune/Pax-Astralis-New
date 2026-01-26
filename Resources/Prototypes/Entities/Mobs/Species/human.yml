@@ -7,7 +7,7 @@
   components:
   - type: Hunger
   - type: Icon # It will not have an icon in the adminspawn menu without this. Body parts seem fine for whatever reason.
-    sprite: Mobs/Species/Human/parts.rsi
+    sprite: _Funkystation/Mobs/Species/Human/parts.rsi # PXM - Resprite.
     state: full
   - type: Thirst
   - type: Butcherable
@@ -30,7 +30,7 @@
       jumpsuit:
         sizeMaps:
           32:
-            sprite: Mobs/Species/Human/displacement.rsi
+            sprite: _Funkystation/Mobs/Species/Human/displacement.rsi # PXM - Resprite.
             state: jumpsuit-female
   - type: Carriable # Frontier: Carrying system from nyanotrasen.
   - type: Speech # Frontier
